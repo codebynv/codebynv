@@ -145,3 +145,15 @@ This is a learning and project focus list, not a claim of equal expertise across
 **Learn → Build → Test → Explain → Improve**
 
 </div>
+
+## Repository presentation checklist
+
+Keep the profile page accurate as projects evolve:
+
+- Link each featured project to its canonical repository.
+- Label demos as frontend-only, prototype, or fully integrated when that distinction matters.
+- Keep the listed technology stack aligned with the implementation.
+- Prefer measurable, verifiable project outcomes over broad claims.
+- Remove stale deployment links when a demo is no longer maintained.
+
+The profile should help a reviewer move from a short project summary to its code and, where available, a working demonstration.

@@ -157,3 +157,13 @@ Keep the profile page accurate as projects evolve:
 - Remove stale deployment links when a demo is no longer maintained.
 
 The profile should help a reviewer move from a short project summary to its code and, where available, a working demonstration.
+
+## Profile accuracy review
+
+Review the profile whenever a project changes status:
+
+- Keep the featured project order aligned with current learning and engineering priorities.
+- Distinguish completed work from prototypes and ongoing experiments.
+- Link to source code and a live demo only when each destination is still accessible.
+- Describe personal contributions precisely when a project was built with a team.
+- Remove outdated claims, broken badges, and technologies that are no longer used in the linked project.

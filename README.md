@@ -167,3 +167,7 @@ Review the profile whenever a project changes status:
 - Link to source code and a live demo only when each destination is still accessible.
 - Describe personal contributions precisely when a project was built with a team.
 - Remove outdated claims, broken badges, and technologies that are no longer used in the linked project.
+
+## Profile maintenance notes
+
+Keep the profile README aligned with work that can be verified in public repositories. Recheck project names, technology labels, links, and current learning focus whenever a featured project changes; remove claims that are no longer accurate.

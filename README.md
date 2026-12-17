@@ -171,3 +171,7 @@ Review the profile whenever a project changes status:
 ## Profile maintenance notes
 
 Keep the profile README aligned with work that can be verified in public repositories. Recheck project names, technology labels, links, and current learning focus whenever a featured project changes; remove claims that are no longer accurate.
+
+## Project evidence and status
+
+For each featured project, keep a concise status label, a one-line problem statement, and links to its source or demonstration. Ensure team projects identify the contribution accurately and that planned features are not presented as completed functionality.

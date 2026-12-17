@@ -175,3 +175,7 @@ Keep the profile README aligned with work that can be verified in public reposit
 ## Project evidence and status
 
 For each featured project, keep a concise status label, a one-line problem statement, and links to its source or demonstration. Ensure team projects identify the contribution accurately and that planned features are not presented as completed functionality.
+
+## Project evidence and status
+
+For each featured project, keep a concise status label, a one-line problem statement, and links to its source or demonstration. Ensure team projects identify the contribution accurately and that planned features are not presented as completed functionality.

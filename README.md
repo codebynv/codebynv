@@ -179,3 +179,7 @@ For each featured project, keep a concise status label, a one-line problem state
 ## Project evidence and status
 
 For each featured project, keep a concise status label, a one-line problem statement, and links to its source or demonstration. Ensure team projects identify the contribution accurately and that planned features are not presented as completed functionality.
+
+## Technical profile consistency
+
+Review featured repositories for consistent naming, descriptions, and technology claims. Make sure profile links resolve to the intended project and that pinned work reflects current priorities rather than simply the most recently updated repositories.

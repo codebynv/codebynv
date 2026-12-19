@@ -183,3 +183,14 @@ For each featured project, keep a concise status label, a one-line problem state
 ## Technical profile consistency
 
 Review featured repositories for consistent naming, descriptions, and technology claims. Make sure profile links resolve to the intended project and that pinned work reflects current priorities rather than simply the most recently updated repositories.
+
+## Project evidence checklist
+
+For each featured project, keep the portfolio description supported by inspectable evidence:
+
+- Link to the repository and, when available, a working demo.
+- Describe the user's problem and the main workflow in plain language.
+- Separate implemented capabilities from planned improvements.
+- Mention the technologies that materially contribute to the implementation.
+- Include a screenshot or short demonstration for interfaces where visuals explain the result.
+- Keep project status and links current as repositories evolve.

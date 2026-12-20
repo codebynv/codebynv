@@ -194,3 +194,13 @@ For each featured project, keep the portfolio description supported by inspectab
 - Mention the technologies that materially contribute to the implementation.
 - Include a screenshot or short demonstration for interfaces where visuals explain the result.
 - Keep project status and links current as repositories evolve.
+
+## Skills evidence mapping
+
+Keep the skills section credible by connecting each important skill to practical evidence:
+
+- Map a language or framework to a repository where it is used.
+- Identify the feature or engineering decision that demonstrates the skill.
+- Prefer a concrete implementation example over a long list of tool names.
+- Distinguish hands-on experience from technologies currently being learned.
+- Update the mapping when a project changes so profile claims remain accurate.

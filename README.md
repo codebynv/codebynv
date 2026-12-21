@@ -204,3 +204,14 @@ Keep the skills section credible by connecting each important skill to practical
 - Prefer a concrete implementation example over a long list of tool names.
 - Distinguish hands-on experience from technologies currently being learned.
 - Update the mapping when a project changes so profile claims remain accurate.
+
+## Profile link health review
+
+Periodically check the links presented on the developer profile:
+
+- Open each featured repository link and confirm it points to the intended project.
+- Check live demo links separately from source-code links.
+- Remove or label demo URLs that are temporary or no longer maintained.
+- Confirm social and contact links use the intended public destinations.
+- Prefer a short descriptive label over a raw URL when presenting a link.
+- Recheck the profile after repository names or deployment addresses change.

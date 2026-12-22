@@ -215,3 +215,8 @@ Periodically check the links presented on the developer profile:
 - Confirm social and contact links use the intended public destinations.
 - Prefer a short descriptive label over a raw URL when presenting a link.
 - Recheck the profile after repository names or deployment addresses change.
+
+
+## Portfolio Evidence Checklist
+
+For each featured project, provide a working demo or reproducible setup, a concise problem statement, the implementation scope, and screenshots that show real functionality. Keep dates and role descriptions consistent across the profile, repository README, and resume. Remove stale links and verify every external destination.

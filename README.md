@@ -220,3 +220,8 @@ Periodically check the links presented on the developer profile:
 ## Portfolio Evidence Checklist
 
 For each featured project, provide a working demo or reproducible setup, a concise problem statement, the implementation scope, and screenshots that show real functionality. Keep dates and role descriptions consistent across the profile, repository README, and resume. Remove stale links and verify every external destination.
+
+
+## Pinned Repository Audit
+
+Review pinned repositories periodically to ensure each one represents current, relevant work. Check that the repository description, topics, README, demo link, and latest meaningful activity are accurate. Unpin archived or superseded projects and prioritize repositories with clear setup instructions and evidence of working features.

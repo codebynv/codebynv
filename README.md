@@ -225,3 +225,8 @@ For each featured project, provide a working demo or reproducible setup, a conci
 ## Pinned Repository Audit
 
 Review pinned repositories periodically to ensure each one represents current, relevant work. Check that the repository description, topics, README, demo link, and latest meaningful activity are accurate. Unpin archived or superseded projects and prioritize repositories with clear setup instructions and evidence of working features.
+
+
+## Profile README Consistency Pass
+
+Keep the profile introduction, skills, featured projects, and contact links aligned with the work currently represented in the repositories. Remove outdated claims and links, and make project descriptions specific about the user's contribution. Verify that badges and embedded statistics still resolve and do not distract from substantive evidence.

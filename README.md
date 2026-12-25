@@ -230,3 +230,8 @@ Review pinned repositories periodically to ensure each one represents current, r
 ## Profile README Consistency Pass
 
 Keep the profile introduction, skills, featured projects, and contact links aligned with the work currently represented in the repositories. Remove outdated claims and links, and make project descriptions specific about the user's contribution. Verify that badges and embedded statistics still resolve and do not distract from substantive evidence.
+
+
+## Project Demo Link Verification
+
+Open every project demo and repository link from the profile in a clean browser session. Confirm that the destination loads, the project name matches the link label, and any required setup or credentials are explained safely. Replace expired deployment URLs and remove links that no longer represent a working public artifact.

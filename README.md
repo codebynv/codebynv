@@ -235,3 +235,8 @@ Keep the profile introduction, skills, featured projects, and contact links alig
 ## Project Demo Link Verification
 
 Open every project demo and repository link from the profile in a clean browser session. Confirm that the destination loads, the project name matches the link label, and any required setup or credentials are explained safely. Replace expired deployment URLs and remove links that no longer represent a working public artifact.
+
+
+## Resume Link and Claim Validation
+
+Review the profile's resume and professional links together. Confirm that each destination is publicly accessible where intended, current, and consistent with the project or experience it represents. Keep skill and achievement claims traceable to concrete work, and remove outdated links rather than leaving visitors at unavailable pages.

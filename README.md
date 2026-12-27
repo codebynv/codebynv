@@ -240,3 +240,8 @@ Open every project demo and repository link from the profile in a clean browser 
 ## Resume Link and Claim Validation
 
 Review the profile's resume and professional links together. Confirm that each destination is publicly accessible where intended, current, and consistent with the project or experience it represents. Keep skill and achievement claims traceable to concrete work, and remove outdated links rather than leaving visitors at unavailable pages.
+
+
+## Project Contribution Evidence
+
+For each featured project, make the contribution clear: describe the problem, the part you implemented, the technology used, and the result that can be demonstrated. Link to relevant source areas or a working demo when available, and distinguish individual work from team outcomes. Keep descriptions factual and consistent with the repository history.

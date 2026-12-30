@@ -245,3 +245,8 @@ Review the profile's resume and professional links together. Confirm that each d
 ## Project Contribution Evidence
 
 For each featured project, make the contribution clear: describe the problem, the part you implemented, the technology used, and the result that can be demonstrated. Link to relevant source areas or a working demo when available, and distinguish individual work from team outcomes. Keep descriptions factual and consistent with the repository history.
+
+
+## Profile README Accessibility Review
+
+Check heading hierarchy, descriptive link labels, image alternative text, and contrast in the profile README. Avoid using decorative badges as the only way to communicate important skills or project information. Confirm that the profile remains understandable on narrow screens and with images unavailable.

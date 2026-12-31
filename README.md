@@ -255,3 +255,8 @@ Check heading hierarchy, descriptive link labels, image alternative text, and co
 ## Portfolio Project Storytelling
 
 Describe each featured project with a concise problem, implementation summary, and verifiable outcome. Prioritize the decisions and contributions that demonstrate engineering ability rather than listing every dependency. Keep screenshots, demos, and repository links consistent with the current state of the project.
+
+
+## Featured Project Ordering
+
+Order featured repositories by relevance, recency, and the strength of evidence available to visitors. Give each project a concise description and a working path to inspect it. Revisit the selection when a project becomes inactive or a stronger example is ready, rather than treating the pinned list as permanent.

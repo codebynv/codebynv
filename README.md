@@ -250,3 +250,8 @@ For each featured project, make the contribution clear: describe the problem, th
 ## Profile README Accessibility Review
 
 Check heading hierarchy, descriptive link labels, image alternative text, and contrast in the profile README. Avoid using decorative badges as the only way to communicate important skills or project information. Confirm that the profile remains understandable on narrow screens and with images unavailable.
+
+
+## Portfolio Project Storytelling
+
+Describe each featured project with a concise problem, implementation summary, and verifiable outcome. Prioritize the decisions and contributions that demonstrate engineering ability rather than listing every dependency. Keep screenshots, demos, and repository links consistent with the current state of the project.

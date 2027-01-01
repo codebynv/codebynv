@@ -260,3 +260,8 @@ Describe each featured project with a concise problem, implementation summary, a
 ## Featured Project Ordering
 
 Order featured repositories by relevance, recency, and the strength of evidence available to visitors. Give each project a concise description and a working path to inspect it. Revisit the selection when a project becomes inactive or a stronger example is ready, rather than treating the pinned list as permanent.
+
+
+## Repository Topic and Description Hygiene
+
+Keep repository descriptions and topics aligned with the actual project purpose and current technology. Use a small set of specific terms that help visitors discover the work, and remove tags that imply unsupported capabilities. Review metadata alongside the README when a project changes direction or reaches a new milestone.
